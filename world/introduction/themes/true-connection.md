@@ -1,10 +1,42 @@
+---
+layout:
+  width: default
+  title:
+    visible: true
+  description:
+    visible: false
+  tableOfContents:
+    visible: true
+  outline:
+    visible: false
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+---
+
 # 🔵 True Connection
+
+<details>
+
+<summary>Metadata</summary>
 
 **Fragment ID:** `PILLAR_THEME_TRUE_CONNECTION`\
 **Type:** Pillar (Theme) – Core
 
-**Canon Summary**\
-In a world filtered through **The System**, hard-coded infrastructures, and regulated tech, True Connection is the rare, dangerous experience of actually touching another mind, body, or spirit without mediation—whether in the flesh, through sync, or via something stranger in the Astral.
+</details>
+
+**Fragment ID:** `PILLAR_THEME_TRUE_CONNECTION`\
+**Type:** Pillar (Theme) – Core
+
+**Summary**\
+In a world fi&#x6C;_&#x74;_&#x65;red through **The System**, hard-coded infrastructures, and regulated tech, True Connection is the rare, dangerous experience of actually touching another mind, body, or spirit without mediation—whether in the flesh, through sync, or via something stranger in the Astral.
 
 **Tension Axis**
 
@@ -14,9 +46,9 @@ In a world filtered through **The System**, hard-coded infrastructures, and regu
 
 **Core Questions**
 
-* Can people still truly _meet_ each other when every interaction is surveilled, optimized, or gamified?
+* Can people still truly _meet_ each other when every interaction is surveilled, optimized, gamified, or illegal?
 * When consciousness can be networked, what is the line between empathy and erasure?
-* Is there a form of connection that The System cannot model or contain?
+* Is there a form of connection that The System can never model or contain?
 
 **Myth & Archetype Roots**
 
@@ -46,7 +78,7 @@ Tag this Pillar on:
 * **Systems/Tech:** Links, sync tech, The Astral, constructs that mediate minds.
 * **Characters:** Lovers across borders, conduits, artists whose work binds crowds, lonely System administrators.
 
-#### Creator Notes (Meta)
+### Creator Notes (Meta)
 
 **Meta-Intent**\
 This is the emotional heart of CODA. True Connection should _always_ feel slightly illicit in Greater Atla: something the world promises in its marketing but actually fears in practice.
